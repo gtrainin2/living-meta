@@ -1,3 +1,31 @@
 {
-  "open_batches": 0
+  "openalex": {
+    "fetched": 0,
+    "new": 0,
+    "duplicate": 0,
+    "error": "RuntimeError: https://api.openalex.org/works kept failing after 5 tries (last status 503)"
+  },
+  "eric": {
+    "fetched": 387,
+    "new": 11,
+    "duplicate": 376,
+    "error": null
+  },
+  "semantic_scholar": {
+    "fetched": 1960,
+    "new": 140,
+    "duplicate": 1820,
+    "error": null
+  },
+  "total_records": 15679,
+  "new_this_run": 151,
+  "versions": {
+    "superseded": 1,
+    "flagged_for_review": 0
+  },
+  "rules": {
+    "conference proceedings": 30,
+    "preprint or repository deposit, no published venue": 1,
+    "remaining_to_screen": 890
+  }
 }
